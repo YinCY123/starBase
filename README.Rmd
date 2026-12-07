@@ -22,6 +22,8 @@ pak::pak_install("YinCY123/starBase")
 
 This is a basic example of how to download RNA interaction data from starBase:
 
+- download for a single target
+
 ```{r example}
 library(starBase)
 
@@ -38,4 +40,19 @@ dl_miRNA_Target(
   cellType = "all",
   ... // currently not used
 )
+```
+
+- batch download
+```{r example}
+genes = c("TP53", "CTLA4", "PECAM1", "KDR", "CDH5")
+
+df_list = lapply(genes, function(x){
+    dl_miRNA_target(
+    genome = "hg38"
+    geneType = "mRNA"
+    miRNA = "all",
+    target = x,
+    cellType = "all"
+  )
+})
 ```
