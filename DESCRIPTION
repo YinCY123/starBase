@@ -1,0 +1,13 @@
+Package: starBase
+Title: Download RNA interaction data from starBase (ENCORI)
+Version: 0.0.1
+Authors@R: 
+    person("Yin", "ChunYou", , "yincy0041@gmail.com", role = c("aut", "cre"))
+Description: Download RNA interaction data from starBase (ENCORI) website with R.
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.0
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    magrittr,
+    tibble
