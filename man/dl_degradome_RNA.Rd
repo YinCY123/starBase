@@ -25,6 +25,8 @@ dl_degradome_RNA(
 
 \item{celltype}{which cell the interaction occurs}
 
+\item{...}{currently not used}
+
 \item{gene}{the symbol id for the RBP, default: all}
 }
 \value{

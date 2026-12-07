@@ -8,6 +8,7 @@
 #' @param degraExpNum the number of target sites
 #' @param target symbol id for the RBP target gene
 #' @param celltype which cell the interaction occurs
+#' @param ... currently not used
 #' 
 #' @export 
 #' @author Yin ChunYou

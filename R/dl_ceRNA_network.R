@@ -10,6 +10,7 @@
 #' @param pval statistics for interaction potnetial
 #' @param fdr multi-test correction for pval
 #' @param pancancerNum the number of cancer types with significant co-expression patterns of the miRNA-target interaction
+#' @param ... currently not used
 #' 
 #' @export 
 #' @author Yin ChunYou

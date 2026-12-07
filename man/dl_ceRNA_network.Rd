@@ -32,6 +32,8 @@ dl_ceRNA_network(
 \item{fdr}{multi-test correction for pval}
 
 \item{pancancerNum}{the number of cancer types with significant co-expression patterns of the miRNA-target interaction}
+
+\item{...}{currently not used}
 }
 \value{
 a data frame

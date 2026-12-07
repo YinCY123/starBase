@@ -45,7 +45,8 @@ dl_RNA_RNA <- function(
 
     # print(url)
 
-    tbl <- read.table(url, skip = 1, header = TRUE, sep = "\t")
+    tbl <- read.table(url, skip = 1, header = TRUE, sep = "\t") %>% 
+        as_tibble()
 
     return(tbl)
 }
